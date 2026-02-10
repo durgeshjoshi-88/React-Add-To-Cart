@@ -1,23 +1,53 @@
-<<<<<<< HEAD
-# React + Vite
+# Shoe Mart — Add to Cart
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📍 **Live Demo:** https://shoe-mart-addtocart.netlify.app/
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Project Overview
 
-## React Compiler
+**Shoe Mart** is a simple and responsive web application that lets users:
+- Browse a list of shoe products
+- Add items to the cart
+- View and manage cart totals
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+This project is built with **React** and demonstrates basic eCommerce features like product listing and cart interaction.
 
-Note: This will impact Vite dev & build performances.
+---
 
-## Expanding the ESLint configuration
+## 📌 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# React-Add-To-Cart
-This is a add to cart feature for any E-commerce website. Here I designed it for the Online_Shoe_Store
->>>>>>> 3dd3aef1e0f387e86f8f708b4b2e17fa0a324f3a
+✔ Display shoes with image, name, and price  
+✔ Add items to cart  
+✔ Increase / decrease item quantity  
+✔ Remove items from cart  
+✔ Dynamic cart total update  
+✔ Responsive layout
+
+---
+
+## 🛠 Built With
+
+- **React**
+- **JavaScript**
+- **CSS / SCSS**
+---
+
+## 🧱 Folder Structure
+
+shoe-mart-addtocart/
+├── public/
+│ └── index.html
+├── src/
+│ ├── components/
+│ │ ├── Header.js
+│ │ ├── Products.js
+│ │ ├── Cart.js
+│ │ └── ProductCard.js
+│ ├── context/
+│ │ └── CartContext.js
+│ ├── App.js
+│ ├── index.js
+│ └── styles.css
+├── package.json
+└── README.md
