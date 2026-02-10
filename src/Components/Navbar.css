@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+}
+.navbar{
+    width: 90%;
+    height: 80px;
+    background-color: rgb(9, 99, 126);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5% 0 5%;
+
+}
+.logo{
+    font-size: 2rem;
+    font-weight: 900;
+    color: rgb(235, 244, 246);
+    
+}
+ul{
+    width: 50%;
+    display: flex;
+    list-style-type: none;
+    justify-content: space-evenly;
+    font-size: 1.2rem;
+    color: rgb(235, 244, 246);
+    
+}
+
+@media (max-width:600px) {
+    .navbar{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+    }
+    ul{
+        width: 90%;
+    }
+}
